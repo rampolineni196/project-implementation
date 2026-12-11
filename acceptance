@@ -1,0 +1,15 @@
+- The system captures and processes demand-related information from authorized Microsoft Teams meetings and channels.
+- AI-extracted requirements, decisions, blockers and action items are supported by verifiable source citations.
+- Demands are tracked throughout the complete lifecycle, from proposal and discovery to engineering delivery and release.
+- Duplicate demands are identified through hybrid semantic, keyword and alias-based matching.
+- Azure DevOps work items and engineering progress are synchronized with the Demand Ledger.
+- Critical demand updates and Azure DevOps write operations require authorized human approval.
+- Users can retrieve demand status, timelines, meeting summaries, blockers and risks through the Microsoft Teams chatbot.
+- Custom Demand Tracker MCP and official Azure DevOps MCP integrations are operational.
+- Meeting-versus-Azure DevOps execution drift is automatically identified.
+- Enterprise authentication, authorization, audit logging and data retention controls are implemented.
+- AI extraction achieves at least 90% precision on approved updates during pilot evaluation.
+- Post-meeting update proposals meet the defined three-minute target, subject to transcript availability.
+- No unauthorized cross-project or cross-meeting data exposure occurs.
+- Monitoring, error handling, retry mechanisms and operational dashboards are implemented.
+- The solution is validated through a pilot involving two to three delivery teams.
