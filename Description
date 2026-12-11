@@ -1,0 +1,26 @@
+### Objective
+
+Design and implement an AI-powered Project Demand Tracking Agent to automate the end-to-end tracking of project demands, from initial requirement discovery and stakeholder discussions in Microsoft Teams through engineering implementation and production release in Azure DevOps.
+
+The solution will establish a centralized Demand Intelligence and Ledger Layer that bridges pre-development discussions with engineering execution, while retaining Azure DevOps as the Engineering System of Record.
+
+### Scope
+
+- Capture demand-related discussions, decisions, requirements, action items and blockers from Microsoft Teams meetings and channels.
+- Implement AI-powered transcript processing, structured information extraction and intelligent entity resolution.
+- Establish a centralized Demand Ledger with lifecycle management, health status, audit history and meeting evidence.
+- Implement bidirectional integration with Azure DevOps for engineering progress tracking and approved demand promotion.
+- Develop a custom Demand Tracker MCP Server and integrate it with the official Azure DevOps MCP Server.
+- Enable conversational demand tracking through a Microsoft Teams chatbot.
+- Implement Human-in-the-Loop approval workflows for critical demand updates and Azure DevOps modifications.
+- Enable automated blocker identification, execution drift detection and executive reporting.
+- Establish enterprise-grade security, role-based access control, data retention, monitoring and observability.
+
+### Expected Business Benefits
+
+- Improved visibility across the end-to-end demand lifecycle.
+- Reduced manual effort in demand tracking and status reporting.
+- Improved traceability of stakeholder decisions and engineering execution.
+- Early identification of delivery risks, blockers and execution gaps.
+- Improved collaboration between business stakeholders and engineering teams.
+- Centralized, conversational access to demand and delivery information.
